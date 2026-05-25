@@ -1,0 +1,295 @@
+MyRating,Status,Title,Authors,Narrators,Series,SeriesNum,RuntimeMin,AudibleRating,AudibleRatings#,Genre,PurchaseDate,ASIN
+,Finished,A Game of Thrones,George R.R. Martin,Roy Dotrice,A Song of Ice and Fire,1,2025,4.7,22976,Science Fiction & Fantasy / Fantasy,2018-07-13,B005C52W9A
+,Finished,We Are Legion (We Are Bob),Dennis E. Taylor,Ray Porter,Bobiverse,1,596,4.7,15144,Science Fiction & Fantasy / Science Fiction,2020-02-11,B01L0831K6
+,Finished,For We Are Many,Dennis E. Taylor,Ray Porter,Bobiverse,2,539,4.7,10309,Science Fiction & Fantasy / Science Fiction,2020-02-11,B01MSE8UU6
+,Finished,All These Worlds,Dennis E. Taylor,Ray Porter,Bobiverse,3,476,4.8,9739,Science Fiction & Fantasy / Science Fiction,2020-02-11,B0734196MB
+,Finished,Heaven's River,Dennis E. Taylor,Ray Porter,Bobiverse,4,1017,4.7,6598,Science Fiction & Fantasy / Science Fiction,2020-06-17,B088C4C3LZ
+,Finished,Not Till We Are Lost,Dennis E. Taylor,Ray Porter,Bobiverse,5,701,4.7,2173,Science Fiction & Fantasy / Science Fiction,2024-09-05,B0CW22CCLX
+,Finished,The Mercy of Gods,James S. A. Corey,Jefferson Mays,Captive's War,1,894,4.5,821,Science Fiction & Fantasy / Science Fiction,2026-04-14,B0CQZ4V3W2
+,Unread,The Shadow of the Wind,Carlos Ruiz Zafon,Daniel Weyman,Cemetery of Forgotten Books,1,1033,4.5,2127,Literature & Fiction / Action & Adventure,2025-04-06,B005EHAE32
+,Finished,Children of Time,Adrian Tchaikovsky,Mel Hudson,Children of Time,1,991,4.5,8778,Science Fiction & Fantasy / Fantasy,2024-09-22,B071Y9TRSB
+,Finished,Children of Ruin,Adrian Tchaikovsky,Mel Hudson,Children of Time,2,925,4.4,3075,Science Fiction & Fantasy / Science Fiction,2025-03-16,1509865845
+,Finished,Convergence,Craig Alanson,R.C. Bray,Convergence,1,1016,4.6,1553,Science Fiction & Fantasy / Fantasy,2025-04-29,B09ZYTMCFN
+,Unread,Dragonslayer,Craig Alanson,R.C. Bray,Convergence,2,1060,4.7,478,Literature & Fiction / Action & Adventure,2026-01-30,B0BVDNSFVD
+,Finished,Consider Phlebas,Iain M. Banks,Peter Kenny,Culture,1,985,4.3,3793,Science Fiction & Fantasy / Science Fiction,2021-09-08,B004EQUC4U
+,Finished,The Player of Games,Iain M. Banks,Peter Kenny,Culture,2,686,4.7,3231,Science Fiction & Fantasy / Fantasy,2026-01-11,B004EF2FXM
+,Finished,Use of Weapons,Iain M. Banks,Peter Kenny,Culture,3,808,4.5,1952,Science Fiction & Fantasy / Science Fiction,2026-01-16,B007O0J9BU
+,InProgress(66.0%),The State of the Art,Iain M. Banks,Peter Kenny,Culture,4,380,4.1,801,Literature & Fiction / Anthologies & Short Stories,2026-01-16,B00HS4UEQQ
+,Unread,Excession,Iain M. Banks,Peter Kenny,Culture,5,955,4.5,2103,Literature & Fiction / Genre Fiction,2026-01-16,B00BIPQV0Y
+,Unread,Inversions,Iain M. Banks,Peter Kenny,Culture,6,686,4.5,986,Science Fiction & Fantasy / Science Fiction,2026-01-16,B00CZGG08I
+,Unread,Look to Windward,Iain M. Banks,Peter Kenny,Culture,7,731,4.7,1241,Science Fiction & Fantasy / Science Fiction,2026-01-16,B00HRIMRO0
+,Finished,The Colour of Magic,Terry Pratchett,"Colin Morgan, Peter Serafinowicz, Bill Nighy",Discworld,1,478,4.5,1800,Science Fiction & Fantasy / Fantasy,2025-05-11,B09LZ1X1RK
+,Finished,Reamde,Neal Stephenson,Malcolm Hillgartner,Dodge,1,2309,4.3,1486,Mystery / Thriller & Suspense,2020-02-11,B005PPGUFY
+,Finished,Dune,Frank Herbert,"Scott Brick, Orlagh Cassidy, Euan Morton, Simon Vance, Ilyana Kadushin, Byron Jennings, David R. Gordon, Jason Culp, Kent Broadhurst, Oliver Wyman, Patricia Kilgarriff, Scott Sowers",Dune,1,1262,4.7,23973,Literature & Fiction / Classics,2020-04-05,B004FTBFSI
+,Finished,Dungeon Crawler Carl,Matt Dinniman,Jeff Hays,Dungeon Crawler Carl,1,811,4.8,6334,Literature & Fiction / Genre Fiction,2026-05-04,B08V87F4GS
+,InProgress(99.0%),Carl's Doomsday Scenario,Matt Dinniman,Jeff Hays,Dungeon Crawler Carl,2,688,4.9,3649,Science Fiction & Fantasy / Fantasy,2026-05-06,B0934KXVRP
+,InProgress(83.0%),The Dungeon Anarchist's Cookbook,Matt Dinniman,"Jeff Hays, The Critical Drinker",Dungeon Crawler Carl,3,1014,4.8,3416,Science Fiction & Fantasy / Fantasy,2026-05-06,B094X95YC3
+,Finished,Columbus Day,Craig Alanson,R.C. Bray,Expeditionary Force,1,983,4.7,6022,Science Fiction & Fantasy / Fantasy,2019-04-05,B01NAE4H74
+,Finished,SpecOps,Craig Alanson,R.C. Bray,Expeditionary Force,2,950,4.7,4222,Science Fiction & Fantasy / Fantasy,2019-04-09,B06WGSK7JG
+,Finished,Paradise,Craig Alanson,R.C. Bray,Expeditionary Force,3,953,4.8,5844,Science Fiction & Fantasy / Fantasy,2019-04-10,B071439YK1
+,Finished,Trouble on Paradise,Craig Alanson,R.C. Bray,Expeditionary Force,3.5,348,4.7,2663,Literature & Fiction / Action & Adventure,2019-04-10,B072YRPDYD
+,Finished,Black Ops,Craig Alanson,R.C. Bray,Expeditionary Force,4,1004,4.8,5031,Science Fiction & Fantasy / Fantasy,2019-04-12,B075NKYLQS
+,Finished,Zero Hour,Craig Alanson,R.C. Bray,Expeditionary Force,5,1040,4.8,5129,Science Fiction & Fantasy / Fantasy,2019-04-13,B078RW477C
+,Finished,Mavericks,Craig Alanson,R.C. Bray,Expeditionary Force,6,1041,4.7,4011,Science Fiction & Fantasy / Science Fiction,2019-04-13,1772306932
+,Finished,Renegades,Craig Alanson,R.C. Bray,Expeditionary Force,7,1027,4.8,3285,Science Fiction & Fantasy / Science Fiction,2019-04-13,1772308633
+,Finished,Homefront: An Expeditionary Force Audio Drama Special,Craig Alanson,"Zachary Quinto, R.C. Bray, Kate Mulgrew, Robert Picardo, Peter Berkrot, full cast",Expeditionary Force,7.5,358,4.2,2156,Science Fiction & Fantasy / Science Fiction,2020-01-19,1772309141
+,Finished,Armageddon,Craig Alanson,R.C. Bray,Expeditionary Force,8,1071,4.8,3006,Science Fiction & Fantasy / Science Fiction,2019-12-17,1774241285
+,Finished,Valkyrie,Craig Alanson,R.C. Bray,Expeditionary Force,9,1185,4.8,3027,Science Fiction & Fantasy / Science Fiction,2020-01-11,1774242621
+,Finished,Critical Mass,Craig Alanson,R.C. Bray,Expeditionary Force,10,1165,4.9,3405,Science Fiction & Fantasy / Science Fiction,2020-07-16,177424361X
+,Unread,Brushfire,Craig Alanson,R.C. Bray,Expeditionary Force,11,1158,4.8,2800,Literature & Fiction / Action & Adventure,2020-12-15,1774246325
+,Finished,Breakaway,Craig Alanson,R.C. Bray,Expeditionary Force,12,1162,4.8,1690,Science Fiction & Fantasy / Science Fiction,2021-06-01,1774248050
+,Finished,Fallout,Craig Alanson,R.C. Bray,Expeditionary Force,13,1349,4.9,2488,Science Fiction & Fantasy / Science Fiction,2021-12-07,B09FRHF65S
+,Finished,Match Game,Craig Alanson,R.C. Bray,Expeditionary Force,14,1220,4.8,1631,Science Fiction & Fantasy / Science Fiction,2022-06-15,B09V1WLWDX
+,Finished,Failure Mode,Craig Alanson,R.C. Bray,Expeditionary Force,15,1162,4.8,2568,Science Fiction & Fantasy / Fantasy,2022-12-06,B0BDNM7XML
+,Finished,Aftermath,Craig Alanson,R.C. Bray,Expeditionary Force,16,1150,4.8,1042,Science Fiction & Fantasy / Science Fiction,2025-02-14,B0C6FPH1RN
+,Finished,Task Force Hammer,Craig Alanson,R.C. Bray,Expeditionary Force,17,1329,4.8,1112,Science Fiction & Fantasy / Science Fiction,2025-02-14,B0D38D8LRS
+,Finished,Gateway,Craig Alanson,R.C. Bray,Expeditionary Force,18,1166,4.8,983,Science Fiction & Fantasy / Science Fiction,2025-04-29,B0DRPT5WLJ
+,Finished,Ground State,Craig Alanson,R.C. Bray,Expeditionary Force,19,1160,4.9,674,Science Fiction & Fantasy / Science Fiction,2026-01-30,B0FS35LWDW
+,Finished,Deathtrap,Craig Alanson,R.C. Bray,Expeditionary Force Mavericks,1,903,4.8,1348,Science Fiction & Fantasy / Science Fiction,2019-12-19,B07R1ZFGG6
+,Finished,Freefall,Craig Alanson,R.C. Bray,Expeditionary Force Mavericks,2,1159,4.8,1210,Science Fiction & Fantasy / Science Fiction,2020-05-31,1774243318
+,Finished,Assassin’s Apprentice,Robin Hobb,Paul Boehmer,Farseer Trilogy,1,1038,4.5,3626,Literature & Fiction / Genre Fiction,2022-12-15,B008Y46JKO
+,Finished,Assassin's Quest,Robin Hobb,Paul Boehmer,Farseer Trilogy,3,2254,4.6,2519,Science Fiction & Fantasy / Fantasy,2023-01-21,B008Y473TA
+,Unread,Best Served Cold,Joe Abercrombie,Steven Pacey,First Law World,1,1588,4.7,5492,Science Fiction & Fantasy / Fantasy,2023-03-31,B004FTZ2EG
+,Finished,The Heroes,Joe Abercrombie,Steven Pacey,First Law World,2,1385,4.7,4432,Science Fiction & Fantasy / Fantasy,2023-03-31,B004N1SM0W
+,Finished,Red Country,Joe Abercrombie,Steven Pacey,First Law World,3,1192,4.8,4302,Science Fiction & Fantasy / Fantasy,2023-05-22,B009OHREJU
+,Finished,Sharp Ends,Joe Abercrombie,"Joe Abercrombie, Steven Pacey",First Law World,,708,4.7,2162,Literature & Fiction / Anthologies & Short Stories,2023-05-24,B01BLUW5AK
+,Finished,Fool’s Assassin,Robin Hobb,"Lee Maxwell-Simpson, Avita Jay",Fitz and the Fool,1,1720,4.6,872,Literature & Fiction / Genre Fiction,2023-03-17,B016P8YESO
+,Finished,Fool’s Quest,Robin Hobb,"Lee Maxwell-Simpson, Avita Jay",Fitz and the Fool,2,2035,4.7,826,Science Fiction & Fantasy / Fantasy,2023-03-17,B016P94O92
+,Finished,Assassin’s Fate,Robin Hobb,"Avita Jay, David Thorpe",Fitz and the Fool,3,2702,4.7,1260,Science Fiction & Fantasy / Fantasy,2023-03-25,B06XC539C7
+,Unread,Prelude to Foundation,Isaac Asimov,William Hope,Foundation,0.5,957,4.7,164,Literature & Fiction / Classics,2024-12-04,B0CBN3PCZZ
+,Unread,Forward the Foundation,Isaac Asimov,William Hope,Foundation,2,927,4.8,134,Science Fiction & Fantasy / Science Fiction,2024-12-04,B0CB6Z11Q2
+,Finished,Foundation,Isaac Asimov,William Hope,Foundation,3,536,4.3,2519,Literature & Fiction / Classics,2025-01-27,0008305927
+,Unread,Foundation and Empire,Isaac Asimov,William Hope,Foundation,4,573,4.6,1096,Literature & Fiction / Classics,2024-12-04,0008305943
+,Unread,Second Foundation,Isaac Asimov,William Hope,Foundation,5,547,4.7,973,Literature & Fiction / Classics,2024-12-04,0008305935
+,Unread,Foundation’s Edge,Isaac Asimov,William Hope,Foundation,6,1012,4.8,136,Literature & Fiction / Classics,2024-12-04,B0CFLY9Z9P
+,Unread,Foundation and Earth,Isaac Asimov,William Hope,Foundation,7,1058,4.6,145,Literature & Fiction / Classics,2024-12-04,B0CHKYQX91
+,Finished,The Lies of Locke Lamora,Scott Lynch,Michael Page,Gentleman Bastard Sequence,1,1319,4.7,6971,Science Fiction & Fantasy / Fantasy,2020-08-15,B004K4EMHE
+,Finished,Red Seas Under Red Skies,Scott Lynch,Michael Page,Gentleman Bastard Sequence,2,1534,4.6,4055,Science Fiction & Fantasy / Fantasy,2020-08-16,B004K3OJ0K
+,Finished,The Republic of Thieves,Scott Lynch,Michael Page,Gentleman Bastard Sequence,3,1423,4.6,3595,Science Fiction & Fantasy / Fantasy,2020-08-21,B00G4JQ1KO
+,Unread,The Will of the Many,James Islington,Euan Morton,Hierarchy,1,1694,4.7,2351,Science Fiction & Fantasy / Fantasy,2026-05-04,B0BXV2K1F4
+,Unread,Hyperion,Dan Simmons,"Marc Vietor, Allyson Johnson, Kevin Pariseau, Jay Snyder, Victor Bevine",Hyperion,1,1244,4.4,4772,Science Fiction & Fantasy / Fantasy,2024-03-09,B004FT951W
+,Finished,Skin in the Game,Nassim Nicholas Taleb,Joe Ochman,Incerto,,500,4.3,897,Business & Careers / Management & Leadership,2018-04-25,B077BM67PG
+,Finished,Ishmael,Daniel Quinn,Anthony Heald,Ishmael Series (abridged),1,174,4.7,243,Literature & Fiction / Genre Fiction,2016-05-08,B004EVJU2U
+,Unread,The Name of the Wind,Patrick Rothfuss,Rupert Degas,Kingkiller Chronicle,1,1683,4.8,18535,Literature & Fiction / Genre Fiction,2018-11-08,B007FGF3P4
+,Finished,The Wise Man's Fear,Patrick Rothfuss,Rupert Degas,Kingkiller Chronicle,2,2569,4.8,14962,Science Fiction & Fantasy / Fantasy,2018-11-16,B007Q36VFC
+,Finished,The Slow Regard of Silent Things,Patrick Rothfuss,Patrick Rothfuss,Kingkiller Chronicle,2.5,219,4.1,1785,Children's Audiobooks / Science Fiction & Fantasy,2018-11-23,B00MNQBI6Y
+,Finished,The Narrow Road Between Desires,"Patrick Rothfuss, Nate Taylor - illustrator","Rupert Degas, Patrick Rothfuss",Kingkiller Chronicle,2.6,261,4.6,564,Science Fiction & Fantasy / Fantasy,2024-01-14,B0C62BT44Z
+,Finished,The King’s Buccaneer,Raymond E. Feist,Peter Joyce,Krondor's Sons,2,1395,4.8,786,Literature & Fiction / Genre Fiction,2022-02-15,B00KMMEYUI
+,Finished,Honoured Enemy,"Raymond E. Feist, William Forstchen",Matt Bates,Legends of the Riftwar,1,797,4.6,299,Literature & Fiction / Action & Adventure,2022-05-08,B00UKCXC4Y
+,Finished,Jimmy the Hand,"Raymond E. Feist, Steve Stirling",Matt Bates,Legends of the Riftwar,3,746,4.5,276,Mystery / Thriller & Suspense,2022-05-22,B00UKCVVYW
+,Finished,Ship of Magic,Robin Hobb,Anne Flosnik,Liveship Traders,1,2120,4.3,1173,Science Fiction & Fantasy / Fantasy,2023-01-21,B008Y4ZU3G
+,Finished,The Mad Ship,Robin Hobb,Anne Flosnik,Liveship Traders,2,2036,4.6,928,Literature & Fiction / Action & Adventure,2023-01-21,B008Y5090Y
+,Finished,Ship of Destiny,Robin Hobb,Anne Flosnik,Liveship Traders,3,2019,4.7,952,Science Fiction & Fantasy / Fantasy,2023-02-08,B008Y45U18
+,Finished,Old Man's War,John Scalzi,William Dufris,Old Man’s War,1,595,4.5,2307,Science Fiction & Fantasy / Fantasy,2025-07-18,B06XNYQJTX
+,Finished,The Ghost Brigades,John Scalzi,William Dufris,Old Man’s War,2,626,4.4,1163,Science Fiction & Fantasy / Fantasy,2025-08-16,B06XNYHSP9
+,Finished,Ready Player One,Ernest Cline,Wil Wheaton,Ready Player One,1,940,4.8,28155,Mystery / Thriller & Suspense,2016-02-03,B007PR58RQ
+,Finished,Royal Assassin,Robin Hobb,Paul Boehmer,Realms of the Elderlings,2,1756,4.7,2651,Literature & Fiction / Action & Adventure,2023-01-19,B008Y46KTY
+,Finished,Fool’s Errand,Robin Hobb,Nick Taylor,Realms of the Elderlings,7,1389,4.7,1479,Science Fiction & Fantasy / Fantasy,2023-02-17,B00B89DUKY
+,Unread,Steelheart,Brandon Sanderson,MacLeod Andrews,Reckoners,1,734,4.5,2977,Literature & Fiction / Classics,2025-05-20,B00F68HHES
+,Finished,Red Rising,Pierce Brown,Tim Gerard Reynolds,Red Rising,1,972,4.7,5237,Science Fiction & Fantasy / Fantasy,2026-03-03,B00I2W0H9W
+,Finished,Golden Son,Pierce Brown,Tim Gerard Reynolds,Red Rising,2,1143,4.8,4006,Science Fiction & Fantasy / Fantasy,2026-03-08,B00R6RTID0
+,Finished,Morning Star,Pierce Brown,Tim Gerard Reynolds,Red Rising,3,1310,4.8,4540,Science Fiction & Fantasy / Science Fiction,2026-03-08,B019NMZR1C
+,Finished,Iron Gold,Pierce Brown,"Tim Gerard Reynolds, John Curless, Julian Elfer, Aedin Moloney",Red Rising,4,1403,4.5,2269,Science Fiction & Fantasy / Fantasy,2026-03-25,B074NBY2Z3
+,Finished,Dark Age,Pierce Brown,"Tim Gerard Reynolds, John Curless, Moira Quirk, James Langton, Rendah Heywood",Red Rising,5,2038,4.7,1861,Science Fiction & Fantasy / Science Fiction,2026-03-25,1980000174
+,Finished,Light Bringer,Pierce Brown,Tim Gerard Reynolds,Red Rising,6,1808,4.9,1480,Science Fiction & Fantasy / Science Fiction,2026-04-11,B0C28VV1NK
+,Finished,Murder in Lamut,"Raymond E. Feist, Joel Rosenberg",Matt Bates,Riftwar Cycle [Chronological Order],5,664,4.2,217,Literature & Fiction / Genre Fiction,2022-05-13,B00UKB2U9I
+,Finished,Daughter of the Empire,"Raymond E. Feist, Janny Wurts",Tania Rodrigues,Riftwar Cycle [Chronological Order],6,1187,4.7,1165,Literature & Fiction / Action & Adventure,2022-02-05,B00JJXXC3G
+,Finished,Silverthorn,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Chronological Order],7,1012,4.7,2084,Mystery / Thriller & Suspense,2022-01-13,B00G04939O
+,Finished,A Darkness at Sethanon,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Chronological Order],8,1260,4.8,1901,Romance / Science Fiction & Fantasy,2022-01-25,B00GP23XUG
+,Finished,Servant of the Empire,"Raymond E. Feist, Janny Wurts",Tania Rodrigues,Riftwar Cycle [Chronological Order],9,1842,4.8,995,Literature & Fiction / Action & Adventure,2022-02-05,B00KI054YE
+,Finished,Mistress of the Empire,"Raymond E. Feist, Janny Wurts",Tania Rodrigues,Riftwar Cycle [Chronological Order],11,1921,4.8,913,Literature & Fiction / Classics,2022-02-15,B00MMR0ZQS
+,Finished,Prince of the Blood,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Chronological Order],15,1009,4.8,879,Mystery / Thriller & Suspense,2022-02-15,B00I9FHY0W
+,Finished,Magician,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Chronological Order],1-2,2174,4.6,4016,Literature & Fiction / Genre Fiction,2022-01-05,B00FGRAALG
+,Finished,Krondor: The Assassins,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Publication Order],15,722,4.8,422,Science Fiction & Fantasy / Fantasy,2022-04-24,B00UVT7B0C
+,Finished,Krondor: Tear of the Gods,Raymond E. Feist,Peter Joyce,Riftwar Cycle [Publication Order],16,782,4.7,421,Science Fiction & Fantasy / Fantasy,2022-04-24,B00VURWU6E
+,Finished,Origin,Dan Brown,Paul Michael,Robert Langdon Series,5,1090,4.3,7531,Literature & Fiction / Action & Adventure,2017-10-08,B01LWQGXO1
+,Finished,Homo Deus,Yuval Noah Harari,Derek Perkins,Sapiens,,894,4.7,11080,History / Modern,2017-07-20,B01HGY2730
+,Finished,Sapiens,Yuval Noah Harari,Derek Perkins,Sapiens,,918,4.7,26725,History / World,2016-09-14,B00VY24CWU
+,Finished,Wizard's First Rule,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,1,2046,4.4,1468,Literature & Fiction / Genre Fiction,2024-04-16,B004FTM7B2
+,Finished,Stone of Tears,Terry Goodkind,Jim Bond,Sword of Truth,2,2314,4.4,837,Science Fiction & Fantasy / Fantasy,2024-05-04,B004FTO3SC
+,Finished,Blood of the Fold,Terry Goodkind,Buck Schirner,Sword of Truth,3,1342,4.6,621,Science Fiction & Fantasy / Fantasy,2024-05-12,B004FTVG4Q
+,Finished,Temple of the Winds,Terry Goodkind,Dick Hill,Sword of Truth,4,1732,4.4,573,Science Fiction & Fantasy / Fantasy,2024-05-18,B004FTRWH6
+,Finished,Soul of the Fire,Terry Goodkind,Buck Schirner,Sword of Truth,5,1456,4.5,449,Science Fiction & Fantasy / Fantasy,2024-05-18,B004FTVFJ2
+,Finished,Faith of the Fallen,Terry Goodkind,John Kenneth,Sword of Truth,6,1800,4.7,455,Science Fiction & Fantasy / Fantasy,2024-05-25,B004FTTEGI
+,Finished,The Pillars of Creation,Terry Goodkind,Jim Bond,Sword of Truth,7,1339,4.4,357,Science Fiction & Fantasy / Fantasy,2024-06-13,B004FTTE5E
+,Finished,Naked Empire,Terry Goodkind,Jim Bond,Sword of Truth,8,1350,4.5,340,Science Fiction & Fantasy / Fantasy,2024-06-13,B004FTM8OI
+,Finished,Chainfire,Terry Goodkind,Jim Bond,Sword of Truth,9,1573,4.6,354,Science Fiction & Fantasy / Fantasy,2024-06-22,B004FTM7L2
+,Finished,Phantom,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,10,1371,4.6,327,Science Fiction & Fantasy / Fantasy,2024-07-05,B004FTTC6A
+,Finished,Confessor,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,11,1395,4.6,368,Science Fiction & Fantasy / Fantasy,2024-07-12,B004FTO0BC
+,Finished,The Omen Machine,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,12,900,4.3,164,Literature & Fiction / Historical Fiction,2024-07-12,B00EJR0LRM
+,Finished,The Third Kingdom,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,13,1027,4.4,167,Science Fiction & Fantasy / Fantasy,2024-07-12,B00EJRUNDO
+,Finished,Severed Souls,Terry Goodkind,Sam Tsoutsouvas,Sword of Truth,14,1090,4.3,12,Mystery / Thriller & Suspense,2024-07-25,B00LWDJBYU
+,Finished,The Golden Fool,Robin Hobb,Nick Taylor,Tawny Man,2,1506,4.8,1321,Science Fiction & Fantasy / Fantasy,2023-02-17,B00BFF1MH4
+,Finished,Fool’s Fate,Robin Hobb,Nick Taylor,Tawny Man,3,1901,4.8,1460,Science Fiction & Fantasy / Fantasy,2023-03-01,B00BTH030U
+,Finished,The Gentle Discipline Book,Sarah Ockwell-Smith,Katy Sobey,The 'Gentle' Series,,452,4.7,223,Relationships / Parenting & Personal Development,2019-11-16,B01N0BHYGW
+,Finished,A Little Hatred,Joe Abercrombie,Steven Pacey,The Age of Madness,1,1219,4.8,4868,Science Fiction & Fantasy / Fantasy,2023-05-24,1409166279
+,Finished,The Trouble with Peace,Joe Abercrombie,Steven Pacey,The Age of Madness,2,1316,4.9,4307,Science Fiction & Fantasy / Fantasy,2023-06-02,1473228522
+,Finished,The Wisdom of Crowds,Joe Abercrombie,Steven Pacey,The Age of Madness,3,1416,4.9,4125,Science Fiction & Fantasy / Fantasy,2023-08-15,1473228530
+,Finished,The Fifth Season: Booktrack Edition,N. K. Jemisin,Robin Miles,The Broken Earth,1,927,4.3,49,Children's Audiobooks / Fairy Tales,2020-01-22,1549102567
+,Finished,The Obelisk Gate,N. K. Jemisin,Robin Miles,The Broken Earth,2,799,4.5,1166,Science Fiction & Fantasy / Fantasy,2020-01-24,B01LBFENW8
+,Finished,The Stone Sky,N. K. Jemisin,Robin Miles,The Broken Earth,3,856,4.5,1087,Literature & Fiction / Classics,2020-01-25,B06XRKNR56
+,Finished,Arcanum Unbounded,Brandon Sanderson,Michael Kramer,The Cosmere,,1311,4.7,1451,Science Fiction & Fantasy / Fantasy,2025-07-15,B01LZGRY2T
+,Finished,Mistborn,Brandon Sanderson,Michael Kramer,The Cosmere,,1499,4.7,9446,Science Fiction & Fantasy / Fantasy,2021-08-16,B004SOKICO
+,Finished,Oathbringer,Brandon Sanderson,"Kate Reading, Michael Kramer",The Cosmere,,3324,4.8,6961,Literature & Fiction / Action & Adventure,2020-11-04,B01N7ZEWLO
+,Finished,Shadows of Self,Brandon Sanderson,Michael Kramer,The Cosmere,,777,4.7,2859,Children's Audiobooks / Science Fiction & Fantasy,2021-08-29,B010HT80M8
+,Finished,The Bands of Mourning,Brandon Sanderson,Michael Kramer,The Cosmere,,901,4.8,2626,Science Fiction & Fantasy / Fantasy,2021-08-29,B016V972PE
+,Finished,The Hero of Ages,Brandon Sanderson,Michael Kramer,The Cosmere,,1665,4.8,6595,Science Fiction & Fantasy / Fantasy,2021-08-20,B004SOKBVM
+,Finished,The Lost Metal,Brandon Sanderson,Michael Kramer,The Cosmere,,1126,4.8,1678,Literature & Fiction / Genre Fiction,2023-01-23,B09N7LLPPV
+,Finished,The Way of Kings,Brandon Sanderson,"Kate Reading, Michael Kramer",The Cosmere,,2729,4.8,13912,Literature & Fiction / Action & Adventure,2020-10-17,B0052EFCH0
+,Finished,The Well of Ascension,Brandon Sanderson,Michael Kramer,The Cosmere,,1757,4.7,6859,Science Fiction & Fantasy / Fantasy,2021-08-19,B004SOKKS6
+,Finished,Wind and Truth,Brandon Sanderson,"Kate Reading, Michael Kramer",The Cosmere,,3768,4.7,2935,Literature & Fiction / Action & Adventure,2024-12-06,B0CQDJ3PND
+,Unread,The Devils,Joe Abercrombie,Steven Pacey,The Devils,1,1507,4.7,3184,Literature & Fiction / Action & Adventure,2025-06-09,B0CXY3P4PW
+,Finished,A Wizard of Earthsea,Ursula K. Le Guin,Kobna Holdbrook-Smith,The Earthsea Quartet,1,420,4.6,1731,Children's Audiobooks / Science Fiction & Fantasy,2023-08-15,B07KRJLBJB
+,Finished,The Tombs of Atuan,Ursula K. Le Guin,Aysha Kala,The Earthsea Quartet,2,341,4.6,671,Children's Audiobooks / Science Fiction & Fantasy,2023-12-03,1473228700
+,Finished,The Farthest Shore,Ursula K. Le Guin,Kobna Holdbrook-Smith,The Earthsea Quartet,3,489,4.7,497,Children's Audiobooks / Science Fiction & Fantasy,2023-12-03,1473228719
+,Finished,Tehanu,Ursula K. Le Guin,Jenny Sterlin,The Earthsea Quartet,4,513,4.6,298,Children's Audiobooks / Literature & Fiction,2023-12-03,B01G9EQ4MI
+,Unread,Tales from Earthsea,Ursula K. Le Guin,Jenny Sterlin,The Earthsea Quartet,5,733,4.7,124,Teen & Young Adult / Literature & Fiction,2023-12-03,B01KOTMWVQ
+,Unread,The Other Wind,Ursula K. Le Guin,Samuel Roukin,The Earthsea Quartet,6,502,4.6,185,Teen & Young Adult / Literature & Fiction,2023-12-03,B071GZHNFP
+,Finished,The Blade Itself,Joe Abercrombie,Steven Pacey,The First Law Trilogy,1,1335,4.7,9583,Science Fiction & Fantasy / Fantasy,2019-09-04,B004FU63Z2
+,Finished,Before They Are Hanged,Joe Abercrombie,Steven Pacey,The First Law Trilogy,2,1358,4.8,7549,Science Fiction & Fantasy / Fantasy,2019-10-21,B004FU0RCM
+,Finished,Last Argument of Kings,Joe Abercrombie,Steven Pacey,The First Law Trilogy,3,1623,4.8,7619,Science Fiction & Fantasy / Fantasy,2019-10-23,B004FU2KKE
+,Finished,Plato's Republic,"The Great Courses, David Roochnik",Professor David Roochnik Ph.D. Pennsylvania State University,The Great Courses: Ancient Philosophy,,734,4.7,249,Politics & Social Sciences / Philosophy,2017-04-20,B00DG6FWZS
+,Finished,Cognitive Behavioral Therapy,"Jason M. Satterfield, The Great Courses",Jason M. Satterfield,The Great Courses: Better Living,,755,4.3,1919,Education & Learning / Education,2016-12-12,B00ZB7OL1Q
+,Finished,The Lean Startup,Eric Ries,Eric Ries,The Lean Startup,,518,4.5,2780,Business & Careers / Business Development & Entrepreneurship,2013-08-11,B005LXUMPO
+,Finished,The Shadow of What Was Lost,James Islington,Michael Kramer,The Licanius Trilogy,1,1528,4.5,3053,Science Fiction & Fantasy / Fantasy,2025-05-20,B00S5AJT3Q
+,Finished,An Echo of Things to Come,James Islington,Michael Kramer,The Licanius Trilogy,2,1588,4.6,2071,Science Fiction & Fantasy / Fantasy,2025-05-30,B074MHB4Q2
+,Finished,The Light of All That Falls,James Islington,Michael Kramer,The Licanius Trilogy,3,1839,4.7,1482,Science Fiction & Fantasy / Fantasy,2025-06-05,1774241676
+,Unread,Gardens of the Moon,Steven Erikson,Ralph Lister,The Malazan Book Of The Fallen,1,1562,4.4,1446,Science Fiction & Fantasy / Fantasy,2023-08-26,1473565537
+,Finished,The Alloy of Law,Brandon Sanderson,Michael Kramer,The Mistborn Saga,4,648,4.6,4533,Literature & Fiction / Genre Fiction,2021-08-20,B0064EI8FU
+,Finished,The Poppy War,R.F. Kuang,Emily Woo Zeller,The Poppy War,1,1137,4.2,1484,Science Fiction & Fantasy / Fantasy,2025-11-17,B07BQ1D8LC
+,Finished,The Dragon Republic,R.F. Kuang,Emily Woo Zeller,The Poppy War,2,1426,4.4,645,Science Fiction & Fantasy / Fantasy,2025-11-20,0008239886
+,Finished,The Burning God,R.F. Kuang,Emily Woo Zeller,The Poppy War,3,1426,4.4,547,Science Fiction & Fantasy / Fantasy,2025-12-10,0008339171
+,Finished,Dragon Keeper,Robin Hobb,Saskia Butler,The Rain Wild Chronicles,1,1022,4.3,803,Science Fiction & Fantasy / Fantasy,2023-03-01,B004FTW0IW
+,Finished,Dragon Haven,Robin Hobb,Jacqui Crago,The Rain Wild Chronicles,2,1251,4.5,751,Romance / Science Fiction & Fantasy,2023-03-01,B004FTU2JQ
+,Finished,City of Dragons,Robin Hobb,Saskia Butler,The Rain Wild Chronicles,3,779,4.5,672,Science Fiction & Fantasy / Fantasy,2023-03-13,B007WSS8HK
+,Finished,Blood of Dragons,Robin Hobb,Avita Jay,The Rain Wild Chronicles,4,1178,4.6,413,Science Fiction & Fantasy / Fantasy,2023-03-17,B07BB3FTVX
+,Finished,Krondor: The Betrayal,Raymond E. Feist,Peter Joyce,The Riftwar Legacy,1,975,4.7,542,Science Fiction & Fantasy / Fantasy,2022-03-24,B00UKCX15O
+,Finished,Jimmy and the Crawler,Raymond E. Feist,Matt Bates,The Riftwar Legacy,4,223,4.2,251,Mystery / Thriller & Suspense,2022-05-08,B06WD3LMPX
+,Finished,Shadow of a Dark Queen,Raymond E. Feist,Peter Joyce,The Serpentwar Saga,1,1193,4.8,945,Science Fiction & Fantasy / Fantasy,2022-02-12,B00NB342AM
+,Finished,Rise of a Merchant Prince,Raymond E. Feist,Peter Joyce,The Serpentwar Saga,2,1088,4.8,858,Science Fiction & Fantasy / Fantasy,2022-02-12,B00NB36HZ0
+,Finished,Rage of a Demon King,Raymond E. Feist,Peter Joyce,The Serpentwar Saga,3,1469,4.8,783,Literature & Fiction / Horror,2022-03-13,B00NB35ASK
+,Finished,Shards of a Broken Crown,Raymond E. Feist,Peter Joyce,The Serpentwar Saga,4,1244,4.8,666,Literature & Fiction / Horror,2022-03-24,B00OL4SC1K
+,Finished,Words of Radiance,Brandon Sanderson,"Kate Reading, Michael Kramer",The Stormlight Archive,2,2893,4.9,10684,Literature & Fiction / Action & Adventure,2020-10-24,B00IMH37E4
+,Finished,Edgedancer,Brandon Sanderson,Kate Reading,The Stormlight Archive,2.5,383,4.6,2245,Literature & Fiction / Action & Adventure,2020-11-04,B07F8CJBKJ
+,Finished,Dawnshard,Brandon Sanderson,"Kate Reading, Michael Kramer",The Stormlight Archive,3.5,425,4.7,1289,Literature & Fiction / Genre Fiction,2024-12-04,B0B75M6Q7Z
+,Finished,Rhythm of War,Brandon Sanderson,"Kate Reading, Michael Kramer",The Stormlight Archive,4,3446,4.8,5463,Literature & Fiction / Action & Adventure,2020-11-17,1473231051
+,Finished,The Sword of Shannara,Terry Brooks,Scott Brick,The Sword of Shannara (Unabridged),1,1581,4.2,773,Science Fiction & Fantasy / Fantasy,2016-08-04,B0187ZKA9A
+,Finished,The Elfstones of Shannara,Terry Brooks,Scott Brick,The Sword of Shannara (Unabridged),2,1387,4.6,397,Science Fiction & Fantasy / Fantasy,2016-09-07,B0187WNW9I
+,Finished,The Tao of Seneca,Seneca presented by Tim Ferriss Audio,John A. Robinson,The Tao of Seneca,1,526,4.4,195,Politics & Social Sciences / Philosophy,2016-06-08,B01AIXB570
+,Unread,The Eye of the World,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,1,1797,4.6,6722,Science Fiction & Fantasy / Fantasy,2020-11-29,B004FTAVYW
+,Unread,The Great Hunt,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,2,1594,4.7,4733,Science Fiction & Fantasy / Fantasy,2021-01-01,B004FT7IZM
+,Unread,The Dragon Reborn,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,3,1488,4.7,3793,Science Fiction & Fantasy / Fantasy,2021-01-05,B004FTD80G
+,Unread,The Shadow Rising,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,4,2473,4.7,3417,Science Fiction & Fantasy / Fantasy,2021-01-05,B004FT9LRK
+,Finished,The Fires of Heaven,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,5,2187,4.7,3030,Science Fiction & Fantasy / Fantasy,2021-01-05,B004FTBCNG
+,Unread,Lord of Chaos,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,6,2492,4.8,3999,Science Fiction & Fantasy / Fantasy,2021-02-21,B004FT9NMI
+,Finished,A Crown of Swords,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,7,1824,4.7,3587,Science Fiction & Fantasy / Fantasy,2021-03-06,B004FTBF5G
+,Finished,The Path of Daggers,Robert Jordan,"Michael Kramer, Kate Reading",The Wheel of Time,8,1405,4.6,2969,Science Fiction & Fantasy / Fantasy,2021-03-16,B004FTIDRE
+,Finished,Winter's Heart,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,9,1452,4.7,2932,Science Fiction & Fantasy / Fantasy,2021-03-20,B00586BBQ8
+,Finished,Crossroads of Twilight,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,10,1564,4.4,2681,Science Fiction & Fantasy / Fantasy,2021-03-20,B004FTEBNO
+,Finished,Knife of Dreams,Robert Jordan,"Kate Reading, Michael Kramer",The Wheel of Time,11,1939,4.7,2169,Science Fiction & Fantasy / Fantasy,2021-05-16,B004FT9NVY
+,Finished,The Gathering Storm,"Robert Jordan, Brandon Sanderson","Michael Kramer, Kate Reading",The Wheel of Time,12,1978,4.9,2576,Science Fiction & Fantasy / Fantasy,2021-05-24,B004FTEZSU
+,Finished,Towers of Midnight,"Robert Jordan, Brandon Sanderson","Kate Reading, Michael Kramer",The Wheel of Time,13,2301,4.9,3399,Science Fiction & Fantasy / Fantasy,2021-05-30,B004FTBDCQ
+,Finished,A Memory of Light,"Robert Jordan, Brandon Sanderson","Michael Kramer, Kate Reading",The Wheel of Time,14,2507,4.9,4773,Science Fiction & Fantasy / Fantasy,2021-06-05,B00AIOWY98
+,Finished,The Last Wish,"Andrzej Sapkowski, Danusia Stok - translator",Peter Kenny,The Witcher,,627,4.6,8138,Science Fiction & Fantasy / Fantasy,2025-09-19,B00HWCA2VG
+,Finished,1984,George Orwell,Andrew Wincott,,,739,4.6,9172,Literature & Fiction / Classics,2016-04-08,B016E6KWA6
+,Finished,A Brief History of Time,Stephen Hawking,John Sackville,,,417,4.6,3152,Science & Engineering / Science,2016-11-05,B01HFL29HS
+,Finished,Accelerate: Building and Scaling High Performing Technology Organizations,"Nicole Forsgren PhD, Jez Humble, Gene Kim",Nicole Forsgren,,,298,4.2,292,Business & Careers / Management & Leadership,2020-03-12,B07BM9HKH9
+,Finished,Autobiography of a Yogi,Paramahansa Yogananda,Ben Kingsley,,,1069,4.7,923,History / World,2016-02-06,B00VV8M6K2
+,Finished,Before & Laughter,Jimmy Carr,Jimmy Carr,,,405,4.8,5133,Biographies & Memoirs / Relationships,2022-08-16,1529413095
+,Finished,Beyond Training,Ben Greenfield,Ben Greenfield,,,1188,4.4,161,Health & Wellness / Fitness,2017-06-17,B015OLGPLC
+,Finished,Black Box Thinking,"Matthew Syed, Matthew Syed Consulting Ltd","Matthew Syed, Simon Slater",,,747,4.7,5709,Business & Careers / Management & Leadership,2016-05-06,B00WKKAGZ2
+,Finished,Born to Run,Christopher McDougall,Fred Sanders,,,666,4.7,4146,Sports & Outdoors / Extreme Sports,2017-12-09,B007RFPNE4
+,Finished,Build,Tony Fadell,Roger Wayne,,,664,4.6,407,Biographies & Memoirs / Professionals & Academics,2022-09-02,B09MSBVCYL
+,Finished,Can't Hurt Me,David Goggins,"David Goggins, Adam Skolnick",,,817,4.9,37829,Relationships / Parenting & Personal Development,2019-02-10,B07KKNG85B
+,Finished,Creative Selection,Ken Kocienda,Ken Kocienda,,,448,4.3,129,Biographies & Memoirs / Professionals & Academics,2018-09-13,B07FFSVBHS
+,Finished,Creativity Inc.,Ed Catmull,Peter Altschuler,,,772,4.7,1549,Arts & Entertainment / Art,2016-06-01,B00IT5YHDY
+,Unread,Crime and Punishment,Fyodor Dostoyevsky,Will Poulter,,,1347,4.6,1152,Literature & Fiction / Classics,2025-10-27,B085F2J4B6
+,Finished,Dare,Barry McDonagh,Barry McDonagh,,,379,4.7,542,Health & Wellness / Psychology & Mental Health,2021-10-12,B01ETUCS7Y
+,Finished,Dare to Lead,Brené Brown,Brené Brown,,,490,4.7,1831,Business & Careers / Career Success,2018-10-13,B07FTL6LT5
+,InProgress(54.0%),David Copperfield,Charles Dickens,Martin Jarvis,,,2073,4.8,1606,Literature & Fiction / Classics,2026-05-09,B004FTIDRO
+,Finished,Deep Work,Cal Newport,Jeff Bottoms,,,464,4.5,4817,Business & Careers / Management & Leadership,2017-04-20,B01D0E32T8
+,Finished,Don Quixote,"John Ormsby - translator, Miguel de Cervantes",Roy McMillan,,,2165,4.4,1097,Literature & Fiction / Classics,2019-12-26,B0052XUR3K
+,Finished,Eat and Run,"Scott Jurek, Steve Friedman",Quincy Dunn-Baker,,,504,4.5,767,Health & Wellness / Fitness,2017-01-08,B008HTGA64
+,Finished,Eat That Frog!,Brian Tracy,Brian Tracy,,,157,4.7,640,Business & Careers / Career Success,2021-02-12,B08NN412W9
+,Finished,Ego Is the Enemy,Ryan Holiday,Ryan Holiday,,,416,4.5,2810,Business & Careers / Career Success,2016-07-09,B01GSIP3TK
+,Unread,Empowered,"Marty Cagan, Chris Jones",Marty Cagan,,,669,4.7,147,Business & Careers / Business Development & Entrepreneurship,2022-11-13,1663709777
+,Finished,Essential,"Joshua Fields Millburn, Ryan Nicodemus",Justin Malik,,,356,4.7,185,Literature & Fiction / Essays,2017-06-17,B01M8K0OVP
+,Finished,Essentialism,Greg McKeown,Greg McKeown,,,374,4.6,2903,Business & Careers / Career Success,2021-10-01,B017TDZGTA
+,Finished,Faster,Michael Hutchinson,Simon Vance,,,391,4.7,184,Sports & Outdoors / Cycling,2018-09-10,B01FGD5DWA
+,Finished,Finding Ultra,Rich Roll,Rich Roll,,,588,4.5,2233,Biographies & Memoirs / Sports,2017-02-08,B0082DF5JS
+,Finished,Flowers For Algernon,Daniel Keyes,Adam Sims,,,506,4.7,2163,Literature & Fiction / Classics,2021-05-24,B074H79HSP
+,Finished,Flybot,Dennis E. Taylor,Ray Porter,,,577,4.6,804,Science Fiction & Fantasy / Science Fiction,2025-07-15,B0F758JYRY
+,Unread,Getting to Yes,"Roger Fisher, William Ury",Dennis Boutsikaris,,,376,4.5,401,Business & Careers / Career Success,2022-09-28,B007XEQWEO
+,Finished,Ghost in the Wires,Kevin Mitnick,Ray Porter,,,839,4.6,2053,Biographies & Memoirs / Professionals & Academics,2016-07-09,B0062P13AI
+,Finished,Good Strategy/Bad Strategy,Richard Rumelt,Sean Runnette,,,709,4.5,458,Business & Careers / Career Success,2023-09-20,0593162927
+,Unread,Habits for Action,Dr Tim Sharp,,,,240,4.4,80,Health & Wellness / Hygiene & Healthy Living,2020-12-29,B08PDP8R99
+,Finished,How Bad Do You Want It?,Matt Fitzgerald,Matt Fitzgerald,,,509,4.5,345,Sports & Outdoors,2019-01-10,B01B6KXL7Q
+,Finished,How to Talk So Little Kids Will Listen,"Joanna Faber, Julie King","Heather Alicia Simms, Michele Pawk, Candace Thaxton, January LaVoy, Rebekkah Ross, Gibson Frazier, Molly Pope",,,608,4.7,1231,Relationships / Parenting & Personal Development,2019-08-09,B01N1LV1TH
+,Unread,Humanly Possible,Sarah Bakewell,Antonia Beamish,,,867,4.8,27,Biographies & Memoirs / Professionals & Academics,2025-07-18,B0BFFW23PN
+,Finished,"I Know What to Do, So Why Don't I Do It?",Nick Hall,Nick Hall,,,605,4.3,924,Business & Careers / Career Success,2017-08-08,B00NMVXV0K
+,Finished,Invisible Women,Caroline Criado Perez,Caroline Criado Perez,,,564,4.7,3238,Computers & Technology / History & Culture,2026-03-08,1473569001
+,Finished,It Doesn't Have to Be Crazy at Work,"Jason Fried, David Heinemeier Hansson",Eileen Stevens,,,198,4.6,36,Business & Careers / Career Success,2018-10-02,0062877089
+,Finished,Kafka on the Shore,"Haruki Murakami, Philip Gabriel - translator","Sean Barrett, Oliver Le Sueur",,,1148,4.4,820,Literature & Fiction / Genre Fiction,2025-07-18,1473582539
+,Finished,Klara and the Sun,Kazuo Ishiguro,Sura Siu,,,616,4.2,3954,Literature & Fiction / Genre Fiction,2021-06-20,0571365507
+,Finished,Main Street Millionaire,Codie Sanchez,Codie Sanchez,,,377,4.7,128,Business & Careers / Business Development & Entrepreneurship,2024-12-05,B0D9HV4NV6
+,Finished,Mindful Hypnobirthing,Sophie Fletcher,Sophie Fletcher,,,610,4.5,205,Health & Wellness / Psychology & Mental Health,2018-03-11,B01NCTNORW
+,Finished,On Having No Head,Douglas Edison Harding,Richard Lang,,,167,4.4,160,Politics & Social Sciences / Philosophy,2020-01-15,B0777SNW8H
+,Finished,Others,James Herbert,Kris Dyer,,,1049,4.4,962,Science Fiction & Fantasy / Fantasy,2020-06-20,B00FGYVTGY
+,Finished,Peak,"Anders Ericsson, Robert Pool",Geoffrey Beevers,,,640,4.6,847,Health & Wellness / Psychology & Mental Health,2016-12-12,B01F4DZO2G
+,Finished,Perennial Seller,Ryan Holiday,Ryan Holiday,,,420,4.6,177,Business & Careers / Marketing & Sales,2017-08-08,B0741RQFMR
+,Unread,Playful Parenting,Lawrence J. Cohen Ph.D.,Lawrence J. Cohen Ph.D.,,,408,4.7,203,Health & Wellness / Psychology & Mental Health,2024-01-02,B004F3AQKM
+,Finished,Principles,Ray Dalio,"Ray Dalio, Jeremy Bobb",,,965,4.5,3096,Business & Careers / Career Success,2017-10-08,B074B83BMZ
+,Finished,Pro Cycling on $10 a Day,Phil Gaimon,Sean Runnette,,,509,4.7,142,Biographies & Memoirs / Sports,2018-05-12,B06XDG9XHP
+,Finished,Project Hail Mary,Andy Weir,Ray Porter,,,970,4.9,40746,Science Fiction & Fantasy / Science Fiction,2026-03-08,B08GB2RLKM
+,Finished,Radical Candor,Kim Scott,Kim Scott,,,563,4.5,1191,Business & Careers / Career Success,2019-10-10,B076MG3DMW
+,Unread,Revolutionary Road,Richard Yates,Mark Bramhall,,,684,4.4,191,Literature & Fiction / Genre Fiction,2024-09-22,B004FU2FT0
+,Finished,Seveneves,Neal Stephenson,Peter Brooke,,,1960,4.1,1170,Literature & Fiction / Classics,2017-11-18,B00VVW1KQ4
+,Finished,Shoe Dog,Phil Knight,Norbert Leo Butz,,,801,4.8,11285,Biographies & Memoirs / Professionals & Academics,2017-07-20,B06XSS47BK
+,Unread,Site Reliability Engineering,"Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy",Liz Porter,,,1208,4.1,25,Business & Careers / Management & Leadership,2023-10-26,B08VKSTZHM
+,Finished,Snow Crash,Neal Stephenson,Jonathan Davis,,,1023,4.1,2018,Science Fiction & Fantasy / Fantasy,2016-01-24,B004FTCDZ2
+,Finished,So Good They Can't Ignore You,Cal Newport,Dave Mallow,,,388,4.5,837,Business & Careers / Career Success,2017-11-18,B01LY6GCBS
+,Unread,Software Engineering at Google,"Titus Winters, Tom Manshreck, Hyrum Wright",Mark Sando,,,1416,4.4,62,Computers & Technology / Programming & Software Development,2023-10-04,B08VKV55RV
+,Finished,Solaris,"Stanislaw Lem, Bill Johnston - translator",Alessandro Juliani,,,462,4.1,1549,Literature & Fiction / Classics,2025-09-16,B00546H54O
+,Finished,Sum: Tales from the Afterlives,David Eagleman,"Gillian Anderson, Emily Blunt, Nick Cave, Jarvis Cocker, David Eagleman, Noel Fielding, Stephen Fry",,,163,4.1,531,Literature & Fiction / Genre Fiction,2023-06-13,B004EW24Q8
+,Finished,Superintelligence,Nick Bostrom,Napoleon Ryan,,,857,4.1,721,Computers & Technology / Computer Science,2016-02-07,B00LPMA33G
+,Finished,SuperLife,Darin Olien,"Darin Olien, Matt Burns",,,449,4.7,361,Health & Wellness / Fitness,2018-08-10,B00XD0QJM2
+,Finished,Team Topologies: Organizing Business and Technology Teams for Fast Flow,"Matthew Skelton, Manuel Pais",Edward Bauer,,,391,4.5,203,Business & Careers / Management & Leadership,2025-08-29,B07VZ1ZTVR
+,Finished,The Addictive Personality,Craig Nakken,Fred Sanders,,,252,4.4,37,Health & Wellness / Addiction & Recovery,2016-11-06,B004I8MJ86
+,Finished,The Beginning of Infinity,David Deutsch,Walter Dixon,,,1200,4.5,302,History / World,2023-05-13,B005HR51PU
+,Finished,The Book You Wish Your Parents Had Read (and Your Children Will Be Glad That You Did),Philippa Perry,Philippa Perry,,,532,4.5,3429,Health & Wellness / Psychology & Mental Health,2019-04-27,0241398304
+,Finished,The Chimp Paradox,Steve Peters,Steve Peters,,,585,4.5,14304,Health & Wellness / Psychology & Mental Health,2016-12-12,B006VE4P6E
+,Finished,The Climb,Chris Froome,Patrick Doherty,,,873,4.6,745,Biographies & Memoirs / Sports,2018-10-11,B00KRL8P22
+,Finished,The Coaching Habit,Michael Bungay Stanier,Daniel Maté,,,183,4.4,926,Business & Careers / Management & Leadership,2021-06-20,B01HH7JUIG
+,Finished,The Courage to Be Disliked,"Fumitake Koga, Ichiro Kishimi",Adrian Mulraney,,,410,4.5,2871,Health & Wellness / Psychology & Mental Health,2025-04-21,B07817JLYT
+,Finished,The Diamond Age,Neal Stephenson,Jennifer Wiltsie,,,1112,4.1,535,Science Fiction & Fantasy / Science Fiction,2016-02-07,B004FT8NE2
+,Finished,The Essential Chomsky,"Noam Chomsky, Anthony Arnove - editor",Kevin Stillwell,,,1345,4.0,173,Politics & Social Sciences / Politics & Government,2017-09-24,B00IGC8QOG
+,Finished,The Graveyard Book,"Neil Gaiman, Dave McKean",Neil Gaiman,,,463,4.7,7369,Children's Audiobooks / Literature & Fiction,2016-08-12,B004EVT7LE
+,Finished,The Inevitable,Kevin Kelly,George Newbern,,,690,4.4,571,Business & Careers / Management & Leadership,2017-06-17,B01I34QZQ2
+,Finished,The Magic of Thinking Big,David Schwartz,Jason Culp,,,571,4.6,2130,Business & Careers / Career Success,2016-06-09,B015EXVKHE
+,Finished,The Manager's Path,Camille Fournier,Janet Metzger,,,607,4.5,178,Business & Careers / Management & Leadership,2019-10-17,1452652171
+,Finished,The Martian,Andy Weir,Wil Wheaton,,,659,4.8,7827,Science Fiction & Fantasy / Science Fiction,2026-03-25,B082BFHCZ5
+,Finished,The Masculine Road,Robert Bly,Michael Toms,,,54,4.5,25,Politics & Social Sciences / Social Sciences,2020-01-12,0781313821
+,Finished,The Phoenix Project,"Gene Kim, Kevin Behr, George Spafford",Chris Ruen,,,886,4.7,2360,Business & Careers / Career Success,2020-02-09,B00VB034GK
+,Finished,The Power of Habit,Charles Duhigg,Mike Chamberlain,,,653,4.4,5666,Business & Careers / Workplace & Organisational Behavior,2017-01-22,B007AK4V62
+,Finished,The Racer,David Millar,John Sackville,,,525,4.6,481,Biographies & Memoirs / Sports,2018-07-04,B016N7K1MU
+,Finished,The Secrets of Power Negotiating,Roger Dawson,Roger Dawson,,,303,4.5,112,Business & Careers / Management & Leadership,2016-11-28,B00NMQURH0
+,Finished,The Spider Network,David Enrich,Mike Chamberlain,,,928,4.3,216,Biographies & Memoirs / True Crime,2017-09-24,B01N6P5JU6
+,Finished,The Subtle Art of Not Giving a F*ck,Mark Manson,Roger Wayne,,,317,4.4,32334,Relationships / Parenting & Personal Development,2017-06-17,B01MG9416Z
+,Finished,The Tour According to G,Geraint Thomas,Dafydd Pritchard,,,389,4.7,396,Biographies & Memoirs / Sports,2018-11-08,1787479153
+,Finished,The Unicorn Project,Gene Kim,Frankie Corzo,,,744,4.5,727,Business & Careers / Management & Leadership,2020-02-10,B08129SJ41
+,Finished,The Wisdom of Failure,"Laurence G. Weinzimmer, Jim McConoughey",Fred Sanders,,,516,4.7,9,Business & Careers / Management & Leadership,2016-11-06,B009L7SMU8
+,Finished,"Thinking, Fast and Slow",Daniel Kahneman,Patrick Egan,,,1204,4.3,2911,Business & Careers / Career Success,2016-03-16,B006QNPQFY
+,Finished,Thoreau: Walden / Civil Disobedience (Unabridged),Henry David Thoreau,Rupert Degas,,,703,4.3,63,Literature & Fiction / Classics,2017-04-20,B004FU2DRY
+,Finished,Tribes,Seth Godin,Seth Godin,,,222,4.2,1082,Business & Careers / Management & Leadership,2017-12-09,B004DS3BU6
+,Unread,Unconditional Parenting,Alfie Kohn,Alfie Kohn,,,521,4.7,247,Relationships / Parenting & Personal Development,2020-04-12,B01IE0IJJG
+,Finished,Unshakeable,Tony Robbins,"Tony Robbins, Jeremy Bobb",,,441,4.5,2377,Money & Finance / Personal Finance,2017-04-20,B01MUDRDSD
+,Finished,Vagabonding,Rolf Potts,Rolf Potts,,,249,4.4,592,Travel & Tourism / Adventure Travel,2016-12-12,B00GCHYSQW
+,Finished,Vibe Coding,"Gene Kim, Steve Yegge",David Cui Cui,,,708,3.1,8,Business & Careers / Computers & Technology,2025-10-09,B0FPGJPYDS
+,Finished,Waking Up,Sam Harris,Sam Harris,,,351,4.5,2661,Politics & Social Sciences / Social Sciences,2020-01-11,B00O5DE74S
+,Finished,WaR: Wizards and Robots,"will.i.am, Brian David Johnson","Brian David Johnson, Daniel Weyman, Ray Panthaki, Becca Stewart, Iwan Rheon",,,508,4.0,20,Children's Audiobooks / Science Fiction & Fantasy,2018-02-09,B06XWV4482
+,Finished,Welcome to the Monkey House,Kurt Vonnegut,"David Strathairn, Maria Tucci",,,684,4.3,62,Literature & Fiction / Anthologies & Short Stories,2024-09-14,B004FTOHN8
+,Finished,What I Talk About When I Talk About Running,Haruki Murakami,Ray Porter,,,263,4.4,2232,Literature & Fiction / World Literature,2017-02-08,B01GSDR03C
+,Finished,Why We Sleep,Matthew Walker,John Sackville,,,811,4.8,10992,Health & Wellness / Physical Illness & Disease,2017-12-09,B077XHZZXY
+,Finished,Witches,Tracy Borman,Maggie Mash,,,741,4.0,72,Literature & Fiction / Historical Fiction,2021-01-14,B00FFBZ7X4
+,Finished,Wizard,Marc J. Seifer,Simon Prebble,,,1333,4.3,174,Biographies & Memoirs / Historical,2017-11-18,B0062PFCZK
+,Finished,YOUR ERRONEOUS ZONES,Wayne W. Dyer,Wayne W. Dyer,,,89,4.7,183,Business & Careers / Career Success,2025-11-15,B079MB93XX
