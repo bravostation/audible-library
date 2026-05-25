@@ -2,9 +2,13 @@
 
 A snapshot of my Audible library, exported for tracking + personal ratings.
 
-- **Books:** 294
+- **Books:** 294 (254 finished · 4 in progress · 36 unread)
+- **Total runtime:** 306,990 min ≈ **5,116 hours** ≈ 213 days nonstop
+- **Sorted by:** Author → Purchase date
 - **Last exported:** 2026-05-25
 - **Source:** `audible-cli` library export
+
+A totals row sits at the bottom of `library.csv` (and `totals` block in `library.json`).
 
 ## Files
 
